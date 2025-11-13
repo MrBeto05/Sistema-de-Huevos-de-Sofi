@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "154773278781",
+    "project_id": "huevos-de-sofi-system",
+    "storage_bucket": "huevos-de-sofi-system.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:154773278781:android:fbabe1fcccb82f28f91a54",
+        "android_client_info": {
+          "package_name": "com.example.mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAyj7lcQPNUHYRKdxxRq19L6OZ0EQqNzwM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
